@@ -1,2 +1,1 @@
-# Syntecxhub_Student_Performance_Analysis
-Student Performance  Analysis Internship Project
+# Syntecxhub_Data_Analytics_Internship_Projects
